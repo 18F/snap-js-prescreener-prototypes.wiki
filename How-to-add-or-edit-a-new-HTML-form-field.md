@@ -2,7 +2,7 @@ You may need to add or edit fields in the HTML form for an existing state, or a 
 
 To make sure that form field interacts successfully with other components (test suite, API), here is a list of places you may want to check when you add or edit a form field.
 
-1. **The JS API**: Take a look at [the SNAP JS API documentation](https://github.com/18F/snap-js-api-prototype/wiki/How-to-use-the-API). Does your field send a new input to the API? If so, you may need to update the API to accept the new input. If not, make sure the form field sends data in a way that matches the API spec.
+1. **The JS API**: Take a look at [the SNAP JS API documentation](https://github.com/18F/snap-js-api-prototype/wiki/How-to-use-the-API-(the-docs!)). Does your field send a new input to the API? If so, you may need to update the API to accept the new input. If not, make sure the form field sends data in a way that matches the API spec.
 
 2. **The JS test suite**: This project contains JS integration tests that verify form functionality end-to-end. You may need to add or update an integration test in the `test` directory. Additionally, you may need to add to `test/helpers.js`, which includes shortcut helper functions for filling out the form -- if you add a new form field, make sure it the integration tests can reach it by including it in `test/helpers.js`.
 
