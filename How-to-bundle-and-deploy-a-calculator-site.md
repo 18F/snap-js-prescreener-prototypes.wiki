@@ -25,8 +25,10 @@ Verify that you have all the files necessary to run a calculator by opening the 
 
 Bundle the HTML page and `shared` folder into one ZIP file and send to the person who manages your website. You can say:
 
-> Here is the HTML, CSS, and Javascript for the SNAP Benefit Calculator tool -- do we have the ability to add these to a page on our website? 
+> "Here is the HTML, CSS, and Javascript for the SNAP Benefit Calculator tool -- do we have the ability to add these to a page on our website?"
 
 ## 3. Communicate about the deployment
 
-If a person or team other than yourself manages your website 
+If a person or team other than yourself manages your website, you may want to ask questions about the following topics: 
+
++ **Analytics**: The calculator tool does not include any analytics code; your website team will need to add analytics manually. 
