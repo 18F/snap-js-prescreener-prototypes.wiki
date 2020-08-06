@@ -3,7 +3,7 @@ Creating a calculator for your own state or territory has four steps:
 1. Add a new state or territory to the SNAP eligibility API prototype
 2. Create an HTML page for the calculator'
 3. Add next steps that households can take after receiving their results
-4. Deploy as a static site 
+4. Deploy as a static site 🚀 
 
 ## 1. Add a new state or territory to the SNAP eligibility API prototype
 
