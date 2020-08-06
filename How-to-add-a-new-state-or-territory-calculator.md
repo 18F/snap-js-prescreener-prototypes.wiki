@@ -30,7 +30,9 @@ If you find you need to add or edit an HTML form field, see [How to add or edit 
 
 ## 3. Add next steps that households can take
 
-TK
+The calculator uses a [form-controls.js](https://github.com/18F/snap-js-prescreener-prototypes/blob/main/prescreeners/form-controls.js) file to handle front-end interactions like validation, calling the API, and displaying next steps to users after they submit the form. 
+
+The form controls file includes a `STATE_OPTIONS` object, which stores data on what next steps households can take after they receive their results. Add a new object with data for the new state or territory, working with a state or local hunger advocate or expert. 
 
 ## 4. Deploy as a static site
 
